@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Uber</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <style>
+      .main {
+        width: 100%;
+        height: 200px;
+      }
+      .head {
+        width: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg" style="background-color: black">
+      <div class="container-fluid">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <h3 class="text-light" style="margin-left: 100px">Uber</h3>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-3">
+            <li class="nav-item">
+              <a
+                class="nav-link active text-light ms-2"
+                aria-current="page"
+                href="#"
+                >Ride</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light ms-2" href="#">Earn</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light ms-2" href="#">Business</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link">Disabled</a>
+            </li>
+          </ul>
+          <div class="dropdown">
+            <button
+              class="btn btn-dark dropdown-toggle border border-dark ms-0"
+              type="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+              style="background-color: black; margin-right: 100px"
+            >
+              About
+            </button>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Action</a></li>
+              <li><a class="dropdown-item" href="#">Another action</a></li>
+              <li><a class="dropdown-item" href="#">Something else here</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <nav
+        class="navbar navbar-expand-lg"
+        style="background-color: black; margin-right: 100px"
+      >
+        <div class="container-fluid">
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a
+                  class="nav-link active text-light ms-2"
+                  aria-current="page"
+                  href="#"
+                  >EN</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-light ms-2" href="#">Help</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-light ms-2" href="#">Login</a>
+              </li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn-outline-light bg-white text-dark rounded-5"
+            >
+              Signup
+            </button>
+          </div>
+        </div>
+      </nav>
+    </nav>
+    <div class="main mt-5">
+      <h1 class="text-center fw-bold" style="color: black; font-size: 40px">
+        Lock in a little peace of mind with Reserve
+      </h1>
+    </div>
+
+    <div class="d-flex align-items-center" style="margin-left: 200px">
+      <div class="input-group mb-3 ms-5 p-2" style="width: 200px">
+        <input
+          type="text"
+          class="form-control"
+          placeholder="Pickup Location"
+          aria-label="Username"
+          aria-describedby="basic-addon1"
+        />
+      </div>
+
+      <div class="input-group mb-3 ms-5 p-2" style="width: 200px">
+        <input
+          type="text"
+          class="form-control"
+          placeholder="Dropoff Location"
+          aria-label="Username"
+          aria-describedby="basic-addon1"
+        />
+      </div>
+
+      <div class="input-group mb-3 ms-5 p-2" style="width: 200px">
+        <input
+          type="text"
+          class="form-control"
+          placeholder="Today"
+          aria-label="Recipient’s username"
+          aria-describedby="basic-addon2"
+        />
+      </div>
+
+      <div class="input-group mb-3 ms-5 p-2" style="width: 200px">
+        <label for="">Time</label><br />
+        <input
+          type="text"
+          class="form-control"
+          placeholder="Now"
+          aria-label="Recipient’s username"
+          aria-describedby="basic-addon2"
+        />
+      </div>
+      <button type="button" class="btn btn-dark ms-5">See Prices</button>
+    </div>
+
+    <div class="head d-flex justify-content-center" style="margin-top: 200px">
+      <p class="text-center mt-5 style">Log in to see your recent activity</p>
+      <button type="button" class="btn btn-dark text-light ms-5 h-25 mt-5">Log in</button>
+    </div>
+
+    <div class="container">
+      <h1 class="mt-5">Suggestions</h1>
+      <div class="row mt-5 ms-5">
+        <div class="col-4">
+          <div class="card bg-light" style="width: 300px;">
+            <div class="card-body">
+              <h6 class="card-title">Ride</h6>
+              <p class="card-text mt-3">
+                Go anywhere with Uber.Request a ride,hop in and go.
+              </p>
+              <img class="img-fluid w-50  mb-5" style="margin-left: 100px;" src="https://mobile-content.uber.com/launch-experience/ride.png" alt="">
+              <button type="button" class="btn btn-light text-dark ms-1">
+                Details
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="col-4">
+            <div class="card bg-light" style="width: 300px">
+            <div class="card-body">
+              <h6 class="card-title">Reserve</h6>
+              <p class="card-text mt-3">
+                Reserve your ride in advance so you can relax on the day your  trip
+              </p>
+              <img class="img-fluid w-50 mb-5" style="margin-left: 100px;" src="https://mobile-content.uber.com/uber_reserve/reserve_clock.png" alt="">
+              <button type="button" class="btn btn-light text-dark ms-1">
+                Details
+              </button>
+              
+            </div>
+          </div>
+        </div>
+        <div class="col-4">
+            <div class="card bg-light" style="width: 300px">
+            <div class="card-body">
+              <h6 class="card-title">Intercity</h6>
+              <p class="card-text mt-3">
+                Get convenient, afforable outstation cabs anytime at your door.
+              </p>
+              <img class="img-fluid w-50 mb-5" src="https://mobile-content.uber.com/launch-experience/intercity.png" style="margin-left: 100px;" style="width: 300px">
+              <button type="button" class="btn btn-light text-dark ms-1">
+                Details
+              </button>
+            
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+        <div class="row mt-5 ms-5">
+            <div class="col-4">
+                <div class="card bg-light" style="width: 300px">
+            <div class="card-body">
+              <h6 class="card-title">Rentals</h6>
+              <p class="card-text mt-3">
+                Get convenient, afforable outstation cabs anytime at your door.
+              </p>
+              <img class="img-fluid w-50 mb-5" src="https://mobile-content.uber.com/launch-experience/intercity.png" style="margin-left: 100px;" style="width: 300px">
+              <button type="button" class="btn btn-light text-dark ms-1">
+                Details
+              </button>
+            
+            </div>
+          </div>
+            </div>
+        </div>
+    </div>
+  </body>
+</html>
